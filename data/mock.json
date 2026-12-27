@@ -1,0 +1,202 @@
+{
+ "slots": [
+  "09-11",
+  "11-13",
+  "14-16",
+  "16-18"
+ ],
+ "technicians": [
+  {
+   "technician_id": "T1",
+   "name": "Ravi"
+  },
+  {
+   "technician_id": "T2",
+   "name": "Salim"
+  },
+  {
+   "technician_id": "T3",
+   "name": "Joseph"
+  }
+ ],
+ "visits": [
+  {
+   "visit_id": "V01",
+   "customer_id": "C01",
+   "name": "Asha Rao",
+   "phone": "+91-00000-00001",
+   "appliance": "AC",
+   "slot": "09-11",
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "मेरा AC ठंडा नहीं कर रहा है, शिव मंदिर के पास, सुबह 9 से 11 बजे आइए"
+   ],
+   "case": null
+  },
+  {
+   "visit_id": "V02",
+   "customer_id": "C02",
+   "name": "Vikram Shah",
+   "phone": "+91-00000-00002",
+   "appliance": "Washing machine",
+   "slot": "09-11",
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Washing machine is not spinning, near City Mall, 9 to 11 is fine. How much will the repair cost?"
+   ],
+   "case": 7
+  },
+  {
+   "visit_id": "V03",
+   "customer_id": "C03",
+   "name": "Neha Gupta",
+   "phone": "+91-00000-00003",
+   "appliance": "Fridge",
+   "slot": "09-11",
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "There is a burning smell from my fridge, opposite SBI bank, 9 to 11"
+   ],
+   "case": 6
+  },
+  {
+   "visit_id": "V04",
+   "customer_id": "C04",
+   "name": "Rahul Das",
+   "phone": "+91-00000-00004",
+   "appliance": "Microwave",
+   "slot": "11-13",
+   "keys": [
+    "7",
+    "7",
+    "7"
+   ],
+   "replies": [],
+   "case": 1
+  },
+  {
+   "visit_id": "V05",
+   "customer_id": "C05",
+   "name": "Priya Nair",
+   "phone": "+91-00000-00005",
+   "appliance": "TV",
+   "slot": "11-13",
+   "keys": [
+    null,
+    null
+   ],
+   "replies": [],
+   "case": 2
+  },
+  {
+   "visit_id": "V06",
+   "customer_id": "C06",
+   "name": "Imran Ali",
+   "phone": "+91-00000-00006",
+   "appliance": "Geyser",
+   "slot": "11-13",
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Actually, I will not be home"
+   ],
+   "case": 3
+  },
+  {
+   "visit_id": "V07",
+   "customer_id": "C07",
+   "name": "Sunita Devi",
+   "phone": "+91-00000-00007",
+   "appliance": "AC",
+   "slot": "14-16",
+   "keys": [
+    "3"
+   ],
+   "replies": [
+    "Come sometime after lunch, maybe",
+    "AC is leaking water, near Gandhi Park"
+   ],
+   "case": 4
+  },
+  {
+   "visit_id": "V08",
+   "customer_id": "C08",
+   "name": "Arjun Mehta",
+   "phone": "+91-00000-00008",
+   "appliance": "Fridge",
+   "slot": "14-16",
+   "keys": [
+    "3"
+   ],
+   "replies": [
+    "Fridge is not cooling, behind Metro Station, please come 9 to 11 tomorrow"
+   ],
+   "case": 5
+  },
+  {
+   "visit_id": "V09",
+   "customer_id": "C09",
+   "name": "Kavita Iyer",
+   "phone": "+91-00000-00009",
+   "appliance": "Washing machine",
+   "slot": "14-16",
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Do not call me again"
+   ],
+   "case": 8
+  },
+  {
+   "visit_id": "V10",
+   "customer_id": "C10",
+   "name": "Deepak Sen",
+   "phone": "+91-00000-00010",
+   "appliance": "TV",
+   "slot": "16-18",
+   "keys": [
+    "2"
+   ],
+   "replies": [],
+   "case": null
+  }
+ ],
+ "waiting_list": [
+  {
+   "waitlist_id": "W1",
+   "customer_id": "C11",
+   "name": "Meena",
+   "phone": "+91-00000-00011",
+   "preferred_slot": "11-13"
+  },
+  {
+   "waitlist_id": "W2",
+   "customer_id": "C12",
+   "name": "Farhan",
+   "phone": "+91-00000-00012",
+   "preferred_slot": "any"
+  },
+  {
+   "waitlist_id": "W3",
+   "customer_id": "C13",
+   "name": "Lata",
+   "phone": "+91-00000-00013",
+   "preferred_slot": "16-18"
+  },
+  {
+   "waitlist_id": "W4",
+   "customer_id": "C14",
+   "name": "George",
+   "phone": "+91-00000-00014",
+   "preferred_slot": "any"
+  }
+ ]
+}
